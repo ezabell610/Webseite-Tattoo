@@ -1,6 +1,6 @@
 .scroll-animation {
     opacity: 0;
-    transform: translateY(80px);
+    transform: translateY(50px);
 
     transition:
         opacity 1s ease,

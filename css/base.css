@@ -10,14 +10,14 @@ header {
     height: 50px;
     z-index: 100;
     padding: 10px 20px;
-    background-color: #111111; 
-    color: #E8E4Df;
+    background-color: var(--black); 
+    color: var(--white);
     font-size: 30px;
 }
 
 body {
     margin: 0;
-    background-color: #1d1d1d;
+    background-color: var(--base);
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -31,7 +31,7 @@ section {
 main {
     flex: 1;
     padding-top: 50px;
-    color: #E8E4Df;
+    color: var(--white);
 }
 
 footer{
@@ -39,19 +39,26 @@ footer{
     justify-content: center;
     align-items: center;
     width: 100%;
-    background-color: #111111;
+    background-color: var(--black);
     gap: 15px;
 }
 
 footer a{
-    color:#E8E4Df;
+    color:var(--white);
     font-size: 15px;
     text-decoration: none;
 }
 
 footer a:hover{
-    color: #873C43;
+    color: var(--akzent);
     text-decoration: underline;
+}
+
+footer button {
+    position: absolute;
+    right: 0;
+    font-size: 12px;
+    padding: 5px 10px;
 }
 
 h1, h2, h3 {

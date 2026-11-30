@@ -15,10 +15,12 @@
 .hero-txt {
     text-align: center;
     position: absolute;
+    font-size: 1.5rem;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    color: #E8E4Df;
+    color: var(--white);
+    font-family: 'Arial', sans-serif;
 }
 
 .socials {
@@ -31,12 +33,12 @@
     display: block;
     width: 30px;
     height: 30px;
-    fill: #E8E4DF;
+    fill: var(--white);
     transition: fill 0.3s ease;
 }
 
 .socials a:hover svg{
-    fill: #873C43;
+    fill: var(--akzent);
 }
 
 .txt {
@@ -45,3 +47,14 @@
     text-align: center;
 }
 
+.language-toggle {
+    background: transparent;
+    color: var(--ash);
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.language-toggle:hover {
+    color: var(--white);
+}

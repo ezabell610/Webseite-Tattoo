@@ -1,0 +1,9 @@
+:root {
+    --black: #111111;
+    --base: #262626;
+    --ash: #8d8a85;
+    --white: #E8E4Df;
+    --akzent-hell: #dc8e6f;
+    --akzent: #b96b4c;
+    --akzent-metal: linear-gradient(110deg, #b96b4c 0%, #cf8466 25%, #e3a388 50%, #cf8466 75%, #b96b4c 100%);
+}
