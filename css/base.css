@@ -25,7 +25,7 @@ body {
 }
 
 section {
-    padding-bottom: 200px;
+    padding-bottom: 150px;
 }
 
 main {
@@ -39,14 +39,15 @@ footer{
     justify-content: center;
     align-items: center;
     width: 100%;
+    padding: 8px 0;
     background-color: var(--black);
-    gap: 15px;
 }
 
 footer a{
     color:var(--white);
     font-size: 15px;
     text-decoration: none;
+    margin: 0 8px;
 }
 
 footer a:hover{

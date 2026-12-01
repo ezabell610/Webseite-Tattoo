@@ -4,12 +4,13 @@ let currentLanguage = localStorage.getItem("language") || "de";
 
 function changeLanguage(language) {
 
-    document.querySelectorAll("[data-de][data-en]").forEach(element => {
-        element.textContent = element.getAttribute(`data-${language}`);
+    // Texte aus translations.js einsetzen
+    document.querySelectorAll("[data-translate]").forEach(element => {
+        const key = element.getAttribute("data-translate");
+        element.textContent = translations[language][key];
     });
 
     document.documentElement.lang = language;
-
     currentLanguage = language;
 
     languageButton.textContent = language === "de" ? "EN" : "DE";
