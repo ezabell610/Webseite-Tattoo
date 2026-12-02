@@ -7,6 +7,7 @@ header {
     top: 0;
     left: 0;
     width: 100%;
+    min-width: 0;
     height: 50px;
     z-index: 100;
     padding: 10px 20px;
@@ -19,6 +20,7 @@ body {
     margin: 0;
     background-color: var(--base);
     min-height: 100vh;
+    min-height: 100svh;
     display: flex;
     flex-direction: column;
     font-family: 'Arial', sans-serif;
@@ -38,6 +40,7 @@ footer{
     display: flex;
     justify-content: center;
     align-items: center;
+    height: 15px;
     width: 100%;
     padding: 8px 0;
     background-color: var(--black);
@@ -48,6 +51,7 @@ footer a{
     font-size: 15px;
     text-decoration: none;
     margin: 0 8px;
+    padding: 8px 0;
 }
 
 footer a:hover{
@@ -64,6 +68,7 @@ footer button {
 
 h1, h2, h3 {
   text-align: center;
+  overflow-wrap: break-word;
 }
 
 img {

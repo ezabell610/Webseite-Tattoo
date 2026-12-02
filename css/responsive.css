@@ -1,0 +1,72 @@
+/* Tablet */
+@media (max-width: 900px) {
+  .galerie {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .studio {
+      flex-direction: column;   
+      align-items: center;
+      gap: 1.5rem;
+  }
+
+  .studio-txt {
+      width: 100%;
+      max-width: 500px;
+  }
+
+  .studio-grid {
+      width: 100%;
+      max-width: 800px;
+      height: auto;             
+  }
+}
+
+/* Handy */
+@media (max-width: 600px) {
+
+  header {
+    padding: 10px 8px 10px 12px;   
+  }
+
+  .galerie {
+    grid-template-columns: 1fr;
+  }
+
+  .slide img {
+    height: auto;
+    width: auto;
+    max-width: 80vw;
+    max-height: 300px;
+    object-fit: fill;   
+  }
+
+  .socials {
+    gap: 0px;
+    justify-content: center;
+  }
+
+  .socials a {
+      padding: 4px;
+  }
+
+  .carousel-buttons { display: none; }
+
+  .language-toggle {
+    padding: 10px 14px;   
+    font-size: 1rem;
+  }
+
+  .hero img {
+    object-position: 60% center; 
+  }
+
+  .carousel-buttons { display: none; }
+
+  .studio-grid {
+        aspect-ratio: 1 / 1;     
+        gap: 8px;
+    }
+
+  
+}

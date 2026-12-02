@@ -1,5 +1,6 @@
 const translations = {
     de: {
+        data: "Datenschutzerklärung",
         hero: "Kunst die unter die Haut geht",
         work: "Meine Arbeit",
         me: "Über mich",
@@ -13,6 +14,7 @@ const translations = {
     },
 
     en: {
+        data: "Privacy policy",
         hero: "Art that goes under ur skin",
         work: "My work",
         me: "About me",
