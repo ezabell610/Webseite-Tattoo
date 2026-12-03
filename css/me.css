@@ -29,7 +29,7 @@
     position: absolute;
     inset: 0;
     border-radius: inherit;
-    box-shadow: inset 0 0 25px 12px var(--ash);
+    box-shadow: inset 0 0 25px 12px var(--black);
     pointer-events: none;
 }
 
