@@ -1,5 +1,6 @@
 .studio {
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
     justify-content: center;
     text-align: center;
     gap: 20px;
@@ -8,17 +9,18 @@
 }
 
 .studio-txt {
-    width: 400px;
+    min-width: 0;
 }
 
 .studio-grid {
     position: relative;
     display: grid;
+    height: 500px;
+    flex: 2;
     grid-template-columns: repeat(3, 1fr);
     grid-template-rows: repeat(6, 1fr);
     gap: 12px;
-    width: 800px;
-    height: 500px;
+    min-width: 0;
 }
 
 .studio-grid > :nth-child(1) { grid-column: 1; grid-row: 1 / 4; }

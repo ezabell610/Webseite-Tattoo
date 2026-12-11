@@ -1,0 +1,99 @@
+.contact {
+    max-width: 700px;
+    margin: 5rem auto;
+    padding: 3rem;
+    background: var(--base);
+    border: 1px solid var(--ash);
+    box-sizing: border-box;
+    border-radius: 0.8rem;
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact label {
+    color: var(--white);
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    margin-top: 12px;
+}
+
+.contact input[type="text"],
+.contact textarea {
+    width: 100%;
+    padding: 14px 16px;
+    background: var(--black);
+    border: 1px solid #444;
+    color: var(--white);
+    font-family: inherit;
+    font-size: 1rem;
+    box-sizing: border-box;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.contact input::placeholder,
+.contact textarea::placeholder {
+    color: var(--ash);
+}
+
+.contact input[type="text"]:focus,
+.contact textarea:focus {
+    border-color: var(--akzent);
+    box-shadow: 0 0 8px #b96b4c33;
+}
+
+.contact textarea {
+    resize: vertical;
+    min-height: 180px;
+}
+
+.contact input[type="submit"] {
+    align-self: center;
+    margin-top: 20px;
+    padding: 13px 28px;
+    background: var(--akzent-metal);
+    border: none;
+    color: var(--black);
+    font-family: inherit;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.contact input[type="submit"]:hover {
+    background: var(--black);
+    color: var(--akzent-hell);
+    outline: 1px solid var(--akzent);
+}
+
+.contact input[type="file"] {
+    width: fit-content;
+    max-width: 100%;
+    color: var(--ash);
+    font-family: inherit;
+    font-size: 0.85rem;
+}
+
+.contact input[type="file"]::file-selector-button {
+    padding: 4px 9px;
+    margin-right: 12px;
+    background: var(--black);
+    border: 1px solid var(--akzent);
+    color: var(--white);
+    font-family: inherit;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.contact input[type="file"]::file-selector-button:hover {
+    background: var(--akzent);
+    color: var(--black);
+}
