@@ -536,7 +536,9 @@ function initCarousel() {
 
     carousel.addEventListener("pointerup", endDrag);
     carousel.addEventListener("pointercancel", endDrag);
-    carousel.addEventListener("lostpointercapture", endDrag);
+    carousel.addEventListener("lostpointercapture", (event) => {
+        if (event.target === carousel) endDrag(event);
+        });
 
 
     // =====================================

@@ -63,14 +63,43 @@
 
   .carousel-buttons { display: none; }
 
-  .studio-grid {
-        aspect-ratio: 1 / 1;     
-        gap: 8px;
+  .studio {
+        grid-template-columns: 1fr;
+        gap: 25px;
     }
-    .contact {
+
+    .studio_txt {
+        width: 100%;
+    }
+
+    .studio-grid {
+        width: 100%;
+        height: 400px;
+    }
+
+  .contact {
       padding-left: 1rem;                          
       padding-right: 1rem;
     }
 
-  
-}
+  .me {
+      display: block;
+    }
+
+  .me .me-img {
+      float: right;
+      width: 42%;
+      max-width: 170px;
+      margin: 0 0 1rem 1rem;
+    }
+
+  .me > div:not(.me-img) {
+      width: auto;
+    }
+  .contact {
+        width: calc(100% - 2rem);
+        padding: 1rem;
+    }
+  }
+
+
