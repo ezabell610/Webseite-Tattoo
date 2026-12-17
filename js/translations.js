@@ -40,11 +40,11 @@ const translations = {
                 Verantwortlich für die Datenverarbeitung auf dieser Website ist:
             </p>
             <p>
-                <strong>[VORNAME NACHNAME]</strong><br>
-                [STRASSE UND HAUSNUMMER]<br>
-                [PLZ UND ORT]<br>
+                <strong>David Kovacosvski</strong><br>
+                Birkenweg 6<br>
+                78112 St.Georgen
                 Deutschland<br><br>
-                E-Mail: [E-MAIL-ADRESSE]
+                E-Mail: otrov.ink@gmail.com
             </p>
 
             <h2>2. Hosting</h2>
@@ -295,17 +295,16 @@ const translations = {
             <h2>Angaben gemäß § 5 DDG</h2>
 
             <p>
-                [VORNAME NACHNAME]<br>
-                [STRASSE UND HAUSNUMMER]<br>
-                [PLZ UND ORT]<br>
+                David Kovacosvski<br>
+                Birkenweg 6<br>
+                78112 St.Georgen<br>
                 Deutschland
             </p>
 
             <h2>Kontakt</h2>
 
             <p>
-                E-Mail: [E-MAIL-ADRESSE]<br>
-                Telefon: [TELEFONNUMMER]
+                E-Mail: otrov.ink@gmail.com
             </p>
 
             <h2>Umsatzsteuer-ID</h2>
@@ -318,9 +317,9 @@ const translations = {
             <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
 
             <p>
-                [VORNAME NACHNAME]<br>
-                [STRASSE UND HAUSNUMMER]<br>
-                [PLZ UND ORT]
+                David Kovacosvski<br>
+                Birkenweg 6<br>
+                78112 St.Georgen
             </p>
 
             <h2>Haftung für Inhalte</h2>
@@ -390,11 +389,11 @@ const translations = {
                 on this website is:
             </p>
             <p>
-                <strong>[FIRST NAME LAST NAME]</strong><br>
-                [STREET AND HOUSE NUMBER]<br>
-                [POSTCODE AND CITY]<br>
+                <strong>David Kovacosvski</strong><br>
+                Birkenweg 6<br>
+                78112 St.Georgen<br>
                 Germany<br><br>
-                Email: [EMAIL ADDRESS]
+                Email: otrov.ink@gmail.com
             </p>
 
             <h2>2. Hosting</h2>
@@ -636,17 +635,16 @@ const translations = {
             <h2>Information pursuant to Section 5 DDG</h2>
 
             <p>
-                [FIRST NAME LAST NAME]<br>
-                [STREET AND HOUSE NUMBER]<br>
-                [POSTAL CODE AND CITY]<br>
+                David Kovacosvski<br>
+                Birkenweg 6<br>
+                78112 St.Georgen<br>
                 Germany
             </p>
 
             <h2>Contact</h2>
 
             <p>
-                Email: [EMAIL ADDRESS]<br>
-                Phone: [PHONE NUMBER]
+                Email: otrov.ink@gmail.com
             </p>
 
             <h2>VAT Identification Number</h2>
@@ -659,9 +657,9 @@ const translations = {
             <h2>Responsible for content pursuant to Section 18 (2) MStV</h2>
 
             <p>
-                [FIRST NAME LAST NAME]<br>
-                [STREET AND HOUSE NUMBER]<br>
-                [POSTAL CODE AND CITY]
+                David Kovacosvski<br>
+                Birkenweg 6<br>
+                78112 St.Georgen
             </p>
 
             <h2>Liability for Content</h2>

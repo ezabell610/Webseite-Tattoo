@@ -66,16 +66,16 @@
   .studio {
         grid-template-columns: 1fr;
         gap: 25px;
-    }
+  }
 
-    .studio_txt {
+  .studio_txt {
         width: 100%;
-    }
+  }
 
-    .studio-grid {
+  .studio-grid {
         width: 100%;
         height: 400px;
-    }
+  }
 
   .contact {
       padding-left: 1rem;                          
@@ -96,6 +96,15 @@
   .me > div:not(.me-img) {
       width: auto;
     }
+
+  .me-img:hover {
+    transform: none;
+  }
+
+  .studio-grid> *:hover {
+    transform: none;
+  }
+
   .contact {
         width: calc(100% - 2rem);
         padding: 1rem;
